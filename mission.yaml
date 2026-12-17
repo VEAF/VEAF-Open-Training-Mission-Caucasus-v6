@@ -192,7 +192,6 @@ FL150 au-dessus de la zone"
     manage_logistics: true   # every carrier and FARP ammo dump becomes a CTLD loading point;
                              # set to false to own logisticUnitTypes/troopZoneShipTypes yourself
   CSAR: true
-  AIEN: true
   SKYNET:
     enabled: true
     include_red_in_radio: false
