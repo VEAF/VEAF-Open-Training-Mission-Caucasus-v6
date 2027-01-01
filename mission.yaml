@@ -66,73 +66,87 @@ modules:
     assets:
       - sort: 1
         name: Arco 1
+        coalition: BLUE
         description: Arco 1 (KC-135, perche) - ouest
         information: "TACAN 51Y AR1
 U251.0 - FL180"
         linked: Arco 1 escort
       - sort: 2
         name: Texaco 1
+        coalition: BLUE
         description: Texaco 1 (KC-135MPRS, panier) - ouest
         information: "TACAN 52Y TX1
 U252.0 - FL220"
         linked: Texaco 1 escort
       - sort: 3
         name: Shell 1
+        coalition: BLUE
         description: Shell 1 (KC-135MPRS, panier) - est
         information: "TACAN 53Y SH1
 U253.0 - FL200"
         linked: Shell 1 escort
       - sort: 4
         name: Shell 2
+        coalition: BLUE
         description: Shell 2 (KC-135, perche) - est
         information: "TACAN 54Y SH2
 U254.0 - FL240"
         linked: Shell 2 escort
       - sort: 5
         name: Magic 1
+        coalition: BLUE
         description: Magic 1 (E-3A) - ouest
         information: "U265.0 - FL300"
         linked: Magic 1 escort
       - sort: 6
         name: Overlord 1
+        coalition: BLUE
         description: Overlord 1 (E-3A) - est
         information: "U266.0 - FL310"
         linked: Overlord 1 escort
       - sort: 7
         name: CSG-74 Stennis
+        coalition: BLUE
         description: CVN-74 Stennis (porte-avions) - large de Batumi
         information: "TACAN 10X STS - ICLS 10 - Link 4 225.0
 Tour 225.0 - S-3B et Pedro par le menu CARRIER OPS"
       - sort: 8
         name: CVN-74 Stennis S3B-Tanker
+        coalition: BLUE
         description: S-3B du Stennis (ravitailleur embarqué)
         information: "TACAN 75Y T74
 U290.9"
       - sort: 9
         name: CSG-01 Tarawa
+        coalition: BLUE
         description: LHA-1 Tarawa (porte-hélicoptères) - large de Batumi
         information: "TACAN 11X TAA - ICLS 11
 Tour 226.0"
       - sort: 10
         name: Tanker Rouge
+        coalition: RED
         description: Tanker Rouge (Il-78M)
         information: "U261.0 - FL200"
         linked: Tanker Rouge escort
       - sort: 11
         name: AWACS Rouge
+        coalition: RED
         description: AWACS Rouge (A-50)
         information: "U260.0 - FL300"
         linked: AWACS Rouge escort
       - sort: 12
         name: Darkstar 1
+        coalition: BLUE
         description: Darkstar 1 (E-3A) - arène, bleu
         information: "U280.0 - FL300"
       - sort: 13
         name: AWACS Arène Rouge
+        coalition: RED
         description: AWACS Arène Rouge (A-50) - arène, rouge
         information: "U281.0 - FL300"
       - sort: 14
         name: Reaper 1
+        coalition: BLUE
         description: Reaper 1 (drone laser) - Beslan
         information: "Laser 1688 - V118.8 AM
 FL150 au-dessus de la zone"
@@ -141,6 +155,7 @@ FL150 au-dessus de la zone"
         mod: AM
       - sort: 15
         name: Reaper 2
+        coalition: BLUE
         description: Reaper 2 (drone laser) - Psebay
         information: "Laser 1687 - V118.9 AM
 FL150 au-dessus de la zone"

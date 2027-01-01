@@ -2,7 +2,7 @@
 # Sections mm_facing / advanced are for readability; the generator merges them.
 # configVersion: the schema/catalogue version this document is authored against. A
 # configUser carries it too, so the tool can detect a version gap on a CTLD upgrade.
-configVersion: "2.5.0"
+configVersion: "2.8.0"
 mm_facing:
   AASystemCrateStacking: false
   AASystemLimitBLUE: 20
@@ -43,17 +43,29 @@ mm_facing:
       maxTroopsOnboard: 80
       useNativeDcsCargoSystem: true
       canTransportWholeVehicle: true
+      crateSpawnSector: rear
+      crateSpawnDistance: 11.3
     Mi-8MT:
       convertNativeLoadToCTLD: false
       cratesEnabled: true
       troopsEnabled: true
       canSlingload: true
       maxCratesOnboard: 2
-      maxWholeVehiclesOnboard: 0
+      maxVehicleWeight: 3000
+      loadableVehiclesBLUE:
+      - M1045 HMMWV TOW
+      - M1043 HMMWV Armament
+      - Hummer
+      loadableVehiclesRED:
+      - BRDM-2
+      - BTR_D
+      maxWholeVehiclesOnboard: 1
       canParachuteDrop: false
       maxTroopsOnboard: 16
       useNativeDcsCargoSystem: true
       canTransportWholeVehicle: true
+      crateSpawnSector: side
+      crateSpawnDistance: 4.0
     UH-1H:
       convertNativeLoadToCTLD: true
       cratesEnabled: true
@@ -70,9 +82,11 @@ mm_facing:
       - BTR_D
       maxWholeVehiclesOnboard: 1
       canParachuteDrop: true
-      maxTroopsOnboard: 8
+      maxTroopsOnboard: 10
       useNativeDcsCargoSystem: true
-      canTransportWholeVehicle: true
+      canTransportWholeVehicle: false
+      crateSpawnSector: side
+      crateSpawnDistance: 3.0
     76MD:
       convertNativeLoadToCTLD: false
       cratesEnabled: true
@@ -114,6 +128,8 @@ mm_facing:
       maxTroopsOnboard: 10
       useNativeDcsCargoSystem: true
       canTransportWholeVehicle: false
+      crateSpawnSector: side
+      crateSpawnDistance: 5.1
     UH-60L:
       convertNativeLoadToCTLD: false
       cratesEnabled: true
@@ -143,7 +159,9 @@ mm_facing:
       canParachuteDrop: true
       maxTroopsOnboard: 40
       useNativeDcsCargoSystem: true
-      canTransportWholeVehicle: false
+      canTransportWholeVehicle: true
+      crateSpawnSector: side
+      crateSpawnDistance: 3.7
     Hercules:
       convertNativeLoadToCTLD: false
       cratesEnabled: true
@@ -388,6 +406,7 @@ mm_facing:
     BRDM-2: 7000
     M1045 HMMWV TOW: 5000
     M1043 HMMWV Armament: 2500
+  hiddenCrateSections: []
   loadCrateFromMenu: true
   loadCrateSearchRadius: 50
   loadableGroups:
@@ -469,6 +488,7 @@ mm_facing:
   slingCutDestroyHeight: 40
   slingLoad: false
   spawnedUnitsPlayerCanDrive: true
+  troopSkill: Excellent
   unpackSearchRadius: 300
   spawnableCrates:
     Combat Vehicles:
@@ -1155,6 +1175,7 @@ advanced:
     load:
       canCargo: true
       type: ammo_cargo
+      size: 1.31
     sling:
       canCargo: true
       shape_name: bw_container_cargo
@@ -1162,3 +1183,4 @@ advanced:
     dynamic:
       canCargo: true
       type: ammo_cargo
+      size: 1.31
